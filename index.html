@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAW FORGE | Premium Gym Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="places.css">
+    <link rel="stylesheet" href="coaches.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Oswald:wght@500;700&family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="training.css">
+    <link rel="stylesheet" href="about.css">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-dumbbell"></i></span> RAW<span class="highlight">FORGE</span>
+        </div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+        </label>
+        <ul class="nav-links">
+            <li><a href="#places" data-text="Places">Places</a></li>
+            <li><a href="#coaches" data-text="Coaches Corner">Coaches Corner</a></li>
+            <li><a href="#training" data-text="Training">Training</a></li>
+            <li><a href="#about" data-text="About">About</a></li>
+            <li><a href="#contact" data-text="Contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">FORGE YOUR <span class="highlight-text">LEGACY</span></h1>
+            <p class="hero-subtitle">Where limits are broken and legends are made. Welcome to the underground.</p>
+            <div class="cta-group">
+                <a href="#training" class="btn btn-primary">Start Training <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="scroll-down">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Places Section -->
+    <section id="places" class="places-container">
+        <!-- Area 1: Strength -->
+        <div class="place-row">
+            <div class="place-image-wrapper">
+                <div class="place-placeholder">
+                    <img src="images/dumbell rack.jpeg">
+                </div>
+            </div>
+            <div class="place-content">
+                <h3 class="place-title">Strength Zone</h3>
+                <p class="place-description">State-of-the-art free weights, power racks, and plate-loaded machines
+                    designed for serious lifters. Forge your body with equipment built for heavy duty performance.</p>
+            </div>
+        </div>
+
+        <!-- Area 2: Cardio -->
+        <div class="place-row">
+            <div class="place-image-wrapper">
+                <div class="place-placeholder">
+                    <img src="images/treadmill.jpeg">
+                </div>
+            </div>
+            <div class="place-content">
+                <h3 class="place-title">Cardio Theater</h3>
+                <p class="place-description">Endurance training elevated. Featuring the latest treadmills, ellipticals,
+                    and rowers with interactive screens to keep you engaged while you push your limits.</p>
+            </div>
+        </div>
+
+        <!-- Area 3: Functional -->
+        <div class="place-row">
+            <div class="place-image-wrapper">
+                <div class="place-placeholder"><img src="images/kettlebell zone.jpeg">
+                </div>
+            </div>
+            <div class="place-content">
+                <h3 class="place-title">Functional Arena</h3>
+                <p class="place-description">A dedicated space for HIIT, CrossFit style workouts, and agility training.
+                    Equipped with kettlebells, battle ropes, sleds, and turf for dynamic movement.</p>
+            </div>
+        </div>
+
+        <!-- Area 4: Combat -->
+        <div class="place-row">
+            <div class="place-image-wrapper">
+                <div class="place-placeholder"><img src="images/boxing zone.jpeg"></div>
+            </div>
+            <div class="place-content">
+                <h3 class="place-title">Combat Zone</h3>
+                <p class="place-description">Find your fight. Our boxing and MMA area includes heavy bags, speed bags,
+                    and a full-size ring for sparring and technique work.</p>
+            </div>
+        </div>
+
+        <!-- Area 5: Recovery -->
+        <div class="place-row">
+            <div class="place-image-wrapper">
+                <div class="place-placeholder">
+                    <img src="images/recovery (1).jpeg">
+                </div>
+            </div>
+            <div class="place-content">
+                <h3 class="place-title">Recovery Lounge</h3>
+                <p class="place-description">Rest is where the growth happens. Relax in our sauna, steam room, or
+                    cryotherapy chamber to accelerate muscle recovery and rejuvenation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coach's Corner Section -->
+    <!-- Coach's Corner Section -->
+    <section id="coaches" class="coaches-section">
+        <!-- Coach Hero Section -->
+        <div class="coaches-hero">
+            <div class="coaches-hero-content">
+                <h1 class="hero-heading">Coach's <span class="highlight">Corner</span></h1>
+                <p class="hero-subheading">Meet the experts who transform bodies, build strength, and inspire
+                    discipline.</p>
+                <a href="#meet-coaches" class="btn btn-primary hero-cta">Meet Our Coaches</a>
+            </div>
+            <div class="coaches-hero-image-wrapper">
+                <img src="images/training.jpg" alt="Master Coach" class="hero-image">
+            </div>
+        </div>
+
+        <!-- Main Coaches Grid Section -->
+        <div id="meet-coaches" class="coaches-main-container">
+            <h2 class="section-title center-title">Our <span class="highlight">Elite Coaches</span></h2>
+
+            <div class="coaches-grid">
+                <!-- Coach 1 -->
+                <div class="coach-card">
+                    <div class="coach-photo">
+                        <img src="images/hany the graeat.jpeg" alt="Vikram Rathore">
+                    </div>
+                    <div class="coach-details">
+                        <h3 class="coach-name">Hany Rambod
+                        </h3>
+                        <p class="coach-short-intro">Specialist in high-volume hypertrophy and contest prep.</p>
+
+                        <div class="coach-metrics">
+                            <div class="metric">
+                                <span class="metric-val">12+</span>
+                                <span class="metric-label">Years Exp</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-val">850+</span>
+                                <span class="metric-label">Clients</span>
+                            </div>
+                        </div>
+
+                        <div class="coach-meta">
+                            <div class="coach-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="coach-achievement">
+                                <i class="fa-solid fa-trophy"></i> World Best Coach
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <!-- Coach 2 -->
+                <div class="coach-card">
+                    <div class="coach-photo">
+                        <img src="images/fitgirl.jpg" alt="Anjali Sundar">
+                    </div>
+                    <div class="coach-details">
+                        <h3 class="coach-name">Anjali sharma</h3>
+                        <p class="coach-short-intro">Functional fitness expert focusing on metabolic conditioning.</p>
+
+                        <div class="coach-metrics">
+                            <div class="metric">
+                                <span class="metric-val">8+</span>
+                                <span class="metric-label">Years Exp</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-val">400+</span>
+                                <span class="metric-label">Clients</span>
+                            </div>
+                        </div>
+
+                        <div class="coach-meta">
+                            <div class="coach-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <div class="coach-achievement">
+                                <i class="fa-solid fa-medal"></i> CrossFit L2 Trainer
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <!-- Coach 3 -->
+                <div class="coach-card">
+                    <div class="coach-photo">
+                        <!-- Placeholder: Use a distinct image -->
+                        <img src="images/shreya  (1).jpeg" style="object-position: center 20%;" alt="Arjun Vijay">
+                    </div>
+                    <div class="coach-details">
+                        <h3 class="coach-name">Shreya </h3>
+                        <p class="coach-short-intro">Balance your body. Calm your mind.</p>
+
+                        <div class="coach-metrics">
+                            <div class="metric">
+                                <span class="metric-val">10+</span>
+                                <span class="metric-label">Years Exp</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-val">600+</span>
+                                <span class="metric-label">Clients</span>
+                            </div>
+                        </div>
+
+                        <div class="coach-meta">
+                            <div class="coach-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="coach-achievement">
+                                <i class="fa-solid fa-dumbbell"></i> Certified Yoga Trainer
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <!-- Coach 4 -->
+                <div class="coach-card">
+                    <div class="coach-photo">
+                        <!-- Placeholder: Use a distinct image -->
+                        <img src="images/dheena.jpeg" alt="Divya Krishnan">
+                    </div>
+                    <div class="coach-details">
+                        <h3 class="coach-name">Dheena</h3>
+                        <p class="coach-short-intro">Injury rehabilitation and mobility flow specialist.</p>
+
+                        <div class="coach-metrics">
+                            <div class="metric">
+                                <span class="metric-val">6+</span>
+                                <span class="metric-label">Years Exp</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-val">300+</span>
+                                <span class="metric-label">Clients</span>
+                            </div>
+                        </div>
+
+                        <div class="coach-meta">
+                            <div class="coach-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="coach-achievement">
+                                <i class="fa-solid fa-user-md"></i> Certified Physio
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Section -->
+    <section id="training" style="background-color: #fff; padding: 80px 0;">
+        <div class="training-container">
+            <!-- Poster Wrapper -->
+            <div class="training-poster">
+
+                <!-- Left Side: Man in Frame -->
+                <div class="poster-image-wrapper">
+                    <!-- Adjusted specifically for Ronnie Colman image -->
+                    <img src="images/dumbell man.jpg" alt="Training Poster" style="object-position: center top;">
+                    <div class="poster-frame">
+                        <div class="poster-overlay-text">
+                            <h2>TRAIN<br>LIKE A<br>LEGEND</h2>
+                            <p>UNLOCK YOUR TRUE POTENTIAL</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Content -->
+                <div class="poster-content">
+                    <div class="section-header">
+                        <h2>OUR <span class="highlight">TRAINING PROGRAMS</span></h2>
+                        <p style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">Comprehensive training solutions
+                            designed for every fitness level.</p>
+                    </div>
+
+                    <div class="program-grid">
+                        <!-- Beginner -->
+                        <div class="program-category">
+                            <h3 class="category-title" style="color:#d32f2f;"><i class="fa-solid fa-person-walking"></i>
+                                &nbsp; Beginner & Foundation</h3>
+                            <ul class="program-list">
+                                <li>Beginner Training (From Scratch)</li>
+                                <li>Foundation Strength</li>
+                                <li>Bodyweight Training</li>
+                                <li>Mobility & Flexibility</li>
+                            </ul>
+                        </div>
+
+                        <!-- Fat Loss -->
+                        <div class="program-category">
+                            <h3 class="category-title" style="color:#d32f2f;"><i class="fa-solid fa-fire"></i> &nbsp;
+                                Fat Loss & Transformation</h3>
+                            <ul class="program-list">
+                                <li>Fat Loss & Weight Loss</li>
+                                <li>Body Transformation</li>
+                                <li>HIIT & Functional Training</li>
+                                <li>Metabolic Conditioning</li>
+                            </ul>
+                        </div>
+
+                        <!-- Muscle -->
+                        <div class="program-category">
+                            <h3 class="category-title" style="color:#d32f2f;"><i class="fa-solid fa-dumbbell"></i>
+                                &nbsp; Muscle & Performance</h3>
+                            <ul class="program-list">
+                                <li>Muscle Gain</li>
+                                <li>Strength & Power</li>
+                                <li>CrossFit Training</li>
+                                <li>Agility & Conditioning</li>
+                            </ul>
+                        </div>
+
+                        <!-- Wellness -->
+                        <div class="program-category">
+                            <h3 class="category-title" style="color:#d32f2f;"><i class="fa-solid fa-heart-pulse"></i>
+                                &nbsp; Wellness & Recovery</h3>
+                            <ul class="program-list">
+                                <li>Yoga & Mobility</li>
+                                <li>Core & Posture Training</li>
+                                <li>Injury Prevention</li>
+                                <li>Recovery Training</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <!-- About Hero -->
+        <div class="about-hero">
+            <div class="about-hero-content">
+                <h1>About Us</h1>
+                <p>Where Strength Meets Discipline</p>
+            </div>
+        </div>
+
+        <!-- Statistics Bar -->
+        <div class="stats-bar">
+            <div class="container flex-stats">
+                <div class="stat-item">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Active Members</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">4.9/5</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">15K+</span>
+                    <span class="stat-label">Success Stories</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Recommend Us</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Who We Are -->
+            <div class="about-split animate-on-scroll">
+                <div class="about-image">
+                    <img src="images/pullup.jpg" alt="Who We Are - Training">
+                </div>
+                <div class="about-text">
+                    <h2 class="about-title">Who We Are</h2>
+                    <p class="about-desc">
+                        A platform built to transform beginners into confident athletes through structured training,
+                        discipline, and consistency.
+                    </p>
+
+                    <!-- Our Mission -->
+                    <div class="mission-card">
+                        <div class="mission-icon">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>To provide complete fitness guidance—from fat loss to muscle gain—through expert-designed
+                            programs, modern facilities, and focused training.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What Makes Us Different -->
+            <div class="features-grid animate-on-scroll">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <div class="feature-title">Beginner-to-Advanced Programs</div>
+                    <div class="feature-text">Structured paths for every level of fitness.</div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                    <div class="feature-title">Fat Loss & Muscle Gain</div>
+                    <div class="feature-text">Scientifically backed plans for real results.</div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-spa"></i></div>
+                    <div class="feature-title">Yoga & Functional Training</div>
+                    <div class="feature-text">Holistic approach to mobility and wellness.</div>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="feature-title">Professional Guidance</div>
+                    <div class="feature-text">Expert coaches to guide your journey.</div>
+                </div>
+            </div>
+
+            <!-- Our Vision -->
+            <div class="vision-section animate-on-scroll">
+                <div class="vision-text">
+                    "To build a community that values strength, health, and lifelong fitness."
+                    <div class="vision-underline"></div>
+                </div>
+            </div>
+
+            <!-- CTA Banner -->
+            <div class="cta-banner animate-on-scroll">
+                <div class="cta-banner-content">
+                    <h2>READY TO <span class="highlight-red">STEP UP</span> YOUR GAME?</h2>
+                    <p>Join the RAW FORGE community and get exclusive training tips, early access to programs, and
+                        special member-only deals.</p>
+                    <div class="cta-form">
+                        <input type="email" placeholder="Enter your email" class="cta-input">
+                        <button class="cta-btn">Get Started</button>
+                    </div>
+                    <p class="cta-subtext">No spam, ever. Unsubscribe anytime.</p>
+                    <div class="app-buttons">
+                        <div class="app-btn"><i class="fa-brands fa-apple"></i> <span>Download on the Store</span></div>
+                        <div class="app-btn"><i class="fa-brands fa-google-play"></i> <span>Get it on Play Store</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Section -->
+            <footer id="contact" class="footer animate-on-scroll">
+                <div class="footer-top">
+                    <div class="footer-subscribe">
+                        <h3>Join the Elite Club</h3>
+                        <p>Join our newsletter for weekly training insights.</p>
+                    </div>
+                    <div class="footer-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <span class="logo-icon"><i class="fa-solid fa-dumbbell"></i></span> RAW<span
+                                class="highlight">FORGE</span>
+                        </div>
+                        <p>The ultimate destination for elite performance. From hypertrophy to functional training, we
+                            forge champions.</p>
+                        <div class="footer-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <div class="link-col">
+                            <h4>Shop</h4>
+                            <ul>
+                                <li><a href="#">Training Programs</a></li>
+                                <li><a href="#">Gym Gear</a></li>
+                                <li><a href="#">Supplements</a></li>
+                                <li><a href="#">Apparel</a></li>
+                            </ul>
+                        </div>
+                        <div class="link-col">
+                            <h4>Help</h4>
+                            <ul>
+                                <li><a href="#">FAQ</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                                <li><a href="#">Member Support</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                        <div class="link-col">
+                            <h4>About</h4>
+                            <ul>
+                                <li><a href="#">Our Story</a></li>
+                                <li><a href="#">The Team</a></li>
+                                <li><a href="#">Careers</a></li>
+                                <li><a href="#">Partnerships</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 RAW FORGE. All rights reserved.</p>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+</body>
+
+<script>
+    // Intersection Observer for About Page Animations
+    document.addEventListener('DOMContentLoaded', () => {
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target); // Animate only once
+                }
+            });
+        }, observerOptions);
+
+        const elements = document.querySelectorAll('.animate-on-scroll');
+        elements.forEach(el => observer.observe(el));
+    });
+</script>
+
+</html>

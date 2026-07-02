@@ -1,0 +1,127 @@
+/* =========================================
+   PLACES SECTION
+   ========================================= */
+
+.places-container {
+    background-color: #ffffff;
+    width: 100%;
+    /* Ensure content stacks properly */
+    display: flex;
+    flex-direction: column;
+}
+
+.place-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 100px;
+    gap: 60px;
+    width: 100%;
+    /* Add bottom spacing between sections as per flow rule */
+    margin-bottom: 40px;
+}
+
+/* Remove margin from the last item if needed, but the rule says 40px margin-bottom between sections */
+.place-row:last-child {
+    margin-bottom: 0;
+}
+
+.place-image-wrapper {
+    width: 50%;
+    /* Flex basis for stability */
+    flex: 1;
+}
+
+/* Placeholder card for image */
+.place-placeholder {
+    width: 100%;
+    /* Fixed height to ensure all cards are the same size */
+    height: 400px;
+    background-color: #e0e0e0;
+    /* Light grey placeholder */
+    border-radius: 12px;
+    /* Ensure image respects border radius */
+    overflow: hidden;
+    position: relative;
+    /* Optional: subtle shadow or gradient for 'premium' feel even without image */
+    background: linear-gradient(145deg, #cacaca, #f0f0f0);
+    box-shadow: 5px 5px 10px #bebebe,
+        -5px -5px 10px #ffffff;
+}
+
+.place-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.place-placeholder:hover img {
+    transform: scale(1.05);
+}
+
+.place-content {
+    width: 50%;
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.place-title {
+    font-family: var(--font-heading);
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+    /* Dark text for light background */
+    margin-bottom: 20px;
+}
+
+.place-description {
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444;
+    max-width: 480px;
+}
+
+/* Responsive Design for Places */
+@media (max-width: 768px) {
+    .place-row {
+        flex-direction: column;
+        padding: 30px;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .place-image-wrapper,
+    .place-content {
+        width: 100%;
+    }
+
+    .place-placeholder {
+        height: 250px;
+        /* Smaller height on mobile */
+    }
+
+    .place-content {
+        padding: 0;
+        /* Remove extra padding on mobile */
+        align-items: center;
+    }
+
+    .place-description {
+        font-size: 16px;
+        /* Slightly adjust for mobile readability if needed */
+    }
+
+    .place-title {
+        font-size: 32px;
+        /* Smaller title on mobile */
+    }
+}
